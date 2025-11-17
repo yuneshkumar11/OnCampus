@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- BRAND COLORS -->
+    <color name="primaryBlue">#2563EB</color>
+    <color name="primaryBlueLight">#3B82F6</color>
+    <color name="blue_primary">#3B82F6</color>
+
+    <color name="primaryBlueDark">#1E40AF</color>
+
+    <!-- Common UI Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="grayText">#6B7280</color>
+    <color name="grayLight">#E5E7EB</color>
+    <color name="grayDark">#4B5563</color>
+
+    <!-- Status Colors -->
+    <color name="statusPending">#3B82F6</color>
+    <color name="statusInProgress">#F59E0B</color>
+    <color name="statusCompleted">#10B981</color>
+
+    <!-- Chat Colors -->
+    <color name="chatUserBg">#DCF8C6</color>
+    <color name="chatAiBg">#E8EAF6</color>
+
+    <!-- Learning / Campus Tags -->
+    <color name="tagTech">#BFDBFE</color>
+    <color name="tagCareer">#DBEAFE</color>
+
+    <!-- Danger / Error -->
+    <color name="dangerRed">#EF4444</color>
+
+</resources>

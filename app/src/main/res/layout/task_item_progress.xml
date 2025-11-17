@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:background="@drawable/bg_card_white_round"
+    android:padding="16dp"
+    android:gravity="center_vertical"
+    android:layout_marginBottom="14dp">
+
+    <!-- Left Icon -->
+    <ImageView
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:padding="10dp"
+        android:background="#FFF4E5"
+        android:src="@drawable/ic_check_progress"
+        android:layout_marginEnd="14dp"
+        android:scaleType="centerInside"
+        android:adjustViewBounds="true"
+        android:backgroundTint="#FFF4E5"
+        android:clipToPadding="false"/>
+
+    <!-- Title + Date -->
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_weight="1"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:layout_height="wrap_content"
+            android:layout_width="match_parent"
+            android:id="@+id/tvTaskTitle"
+            android:text="Prepare for Physics Quiz"
+            android:textStyle="bold"
+            android:textColor="#1A1A1A"
+            android:textSize="15sp"/>
+
+        <TextView
+            android:layout_height="wrap_content"
+            android:layout_width="match_parent"
+            android:id="@+id/tvTaskDate"
+            android:text="Due: Nov 13, 2025"
+            android:textSize="13sp"
+            android:textColor="#6F6F6F"
+            android:layout_marginTop="4dp"/>
+    </LinearLayout>
+
+    <!-- STATUS BADGE -->
+    <TextView
+        android:id="@+id/tvStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingLeft="14dp"
+        android:paddingRight="14dp"
+        android:paddingTop="6dp"
+        android:paddingBottom="6dp"
+        android:text="In Progress"
+        android:textColor="#FFFFFF"
+        android:textSize="13sp"
+        android:background="@drawable/bg_status_orange"
+        android:gravity="center"/>
+</LinearLayout>

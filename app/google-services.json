@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "841225174433",
+    "project_id": "oncampus-574e4",
+    "storage_bucket": "oncampus-574e4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:841225174433:android:9936c5b4055fce67ff9fe0",
+        "android_client_info": {
+          "package_name": "com.example.oncampus"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZNAwPD1-1X6K0mDUKK_08Jgst_3iQIio"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

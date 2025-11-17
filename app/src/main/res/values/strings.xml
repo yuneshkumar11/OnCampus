@@ -1,0 +1,19 @@
+<resources>
+
+    <style name="AppTheme" parent="Theme.AppCompat.Light.NoActionBar">
+        <!-- primary colors if needed -->
+        <item name="android:statusBarColor">@color/blue_primary</item>
+    </style>
+
+    <string name="task_schedule">Task Schedule</string>
+    <string name="notes">Notes</string>
+    <string name="campus_map">Campus Map</string>
+    <string name="query_ask">Query Ask</string>
+    <string name="emergency_contacts">Emergency Contacts</string>
+    <string name="settings">Settings</string>
+    <string name="time_table">Time Table</string>
+    <string name="events">Events</string>
+    <string name="help">Help</string>
+    <string name="logout">Logout</string>
+
+</resources>
